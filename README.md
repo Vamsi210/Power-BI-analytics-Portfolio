@@ -48,7 +48,7 @@ Each project folder contains:
 
 ## 📞 Connect With Me
 
-- **LinkedIn:** [Your LinkedIn Profile]
+- **LinkedIn:** www.linkedin.com/in/vamsigotivada
 - **Email:** vamsi.gotivada21@gmail.com
 
 
